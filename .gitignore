@@ -1,0 +1,47 @@
+# ==========================================
+# GURU GITIGNORE: Específico para Django
+# ==========================================
+
+# 1. Credenciales y Configuraciones Locales (¡CRÍTICO!)
+.env
+local_settings.py
+*.pem
+*.key
+
+# 2. Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 3. Python (Core)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# 4. Entornos Virtuales
+venv/
+env/
+.venv/
+pip-log.txt
+
+# 5. Django Específico
+# Ignora la base de datos local por defecto
+db.sqlite3
+db.sqlite3-journal
+# Ignora archivos multimedia subidos en desarrollo local
+media/
+# Ignora la carpeta de recolección de estáticos (collectstatic)
+staticfiles/
+static_root/
+
+# 6. Node.js (Si usas frontend integrado como Tailwind)
+node_modules/
+dist/
+
+# 7. Entornos de Desarrollo (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
